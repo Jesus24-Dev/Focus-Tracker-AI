@@ -1,12 +1,6 @@
-import express from "express"
-const app = express()
 import type { Request, Response, NextFunction } from "express"
 import { compareSignature } from '../utils/crypto.js';
-app.use(express.json({
-    verify: (req: Request, res: Response, buf: Buffer) => {
-        req.rawBody = buf.toString();
-    }
-}));
+
 const validateSignature = (req: Request, res: Response, next: NextFunction) => {
     const signature = req.headers['x-signature'];
 
@@ -27,11 +21,5 @@ const validateSignature = (req: Request, res: Response, next: NextFunction) => {
     next();
 };
 
-
-app.post('/', validateSignature, (req, res) => {
-   res.send('valido')
-})
-
-app.listen(3000)
 
 export {validateSignature}
