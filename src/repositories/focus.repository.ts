@@ -2,7 +2,7 @@ import {db} from "../config/sqlite.js";
 import type { FocusEventCreateType } from "../types/focus-event.type.js";
 
 export async function createFocusEvent(data: FocusEventCreateType){
-    const stmt = db.prepare(`INSER INTO focus_events 
+    const stmt = db.prepare(`INSERT INTO focus_events 
         (event_type, user, duration, app, category)
         VALUES (?, ?, ?, ?, ?)`);
 
