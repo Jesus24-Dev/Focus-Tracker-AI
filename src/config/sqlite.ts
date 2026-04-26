@@ -23,7 +23,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS webhook_logs (
         raw_payload TEXT NOT NULL,
         signature TEXT NOT NULL,
         status TEXT NOT NULL,
-        error_message TEXT,
+        error_message TEXT ,
         created_at DATETIME DEFAULT CURRENT_TIMESTAMP
         );
     `)
