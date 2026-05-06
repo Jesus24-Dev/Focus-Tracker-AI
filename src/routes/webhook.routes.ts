@@ -4,6 +4,6 @@ import { validateSignature } from "../middlewares/signature.middleware.js";
 
 const router = Router();
 
-router.post('/webhook/focus', validateSignature, handleWebhook);
+router.post('/webhook', validateSignature, handleWebhook);
 
 export default router;
