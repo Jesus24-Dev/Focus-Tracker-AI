@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const dbPath = path.resolve(__dirname, "../database/focus.db");
+const dbPath = path.resolve("./database.db");
 
 const db = new sqlite.DatabaseSync(dbPath);
 
