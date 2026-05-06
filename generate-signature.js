@@ -1,6 +1,9 @@
 import crypto from 'crypto';
+import dotenv from 'dotenv';
 
-const SECRET = process.env.SECRET_KEY || 'super_secret_key';
+dotenv.config();
+
+const SECRET = process.env.SECRET_KEY || 'your_signature_secret';
 
 const payload = JSON.stringify({
   type: "focus.session.completed",
