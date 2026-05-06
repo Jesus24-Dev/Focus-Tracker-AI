@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 
 dotenv.config();
 
-const SECRET = process.env.SECRET_KEY || 'super_secret_key'
+const SECRET = process.env.SECRET_KEY || 'your_signature_secret'
 
 
 export function generateSignature(payload: string): string {
